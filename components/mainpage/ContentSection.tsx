@@ -74,21 +74,13 @@ Virtual laboratories allow students to practice procedures in a safe, interactiv
                 <br />- This study aims to evaluate the effectiveness of training with virtual versus traditional laboratories on nursing students&apos; skills in anthropometric measurements..
                <br />
                 <strong>Objectives:</strong>
-                <br />- Monitor Early Growth and Development: Precisely track key indicators like weight, length, and head circumference to assess if the child is growing appropriately for their age.
-                <br />- Detect Nutritional Risks and Disorders Early: Identify undernutrition (wasting, stunting), overweight, or signs of developmental concerns before they escalate.
-                <br />- Support Timely Health Interventions: Enable healthcare providers to recommend early dietary, medical, or social support based on accurate data.                {!isExpandedGoals && <span className="dot"> ...</span>}
+                <br />- To evaluate the effect of virtual versus traditional laboratory training on nursing students’ skills in anthropometric measurements.               
+                {!isExpandedGoals && <span className="dot"> ...</span>}
                 {isExpandedGoals && (
                   <span className="moreText">
-              <br />- Ensure Consistency in Growth Assessments: Use standardized methods—especially important in this age group where small measurement errors can have big impacts.
-              <br />- Facilitate Parental Guidance: Help caregivers understand their child’s development and empower them with actionable information for care and feeding practices.
-              <br />- Build Reliable Public Health Data: Generate quality data for research and policy decisions on infant nutrition, growth standards, and program planning.                  
-              <br />- Ensure Accurate Growth Monitoring: Standardized procedures make sure that weight, height, and other body measurements are taken consistently, allowing for reliable comparisons over time.
-              <br />- Facilitate Early Detection of Growth Problems: By using precise techniques, even subtle deviations from normal growth patterns can be identified promptly.
-              <br />- Support Diagnosis and Clinical Decision-Making: Proper procedures provide dependable data that healthcare professionals rely on to assess nutritional status and determine medical or dietary interventions.
-              <br />- Promote Standardization Across Settings: Whether in clinics, schools, or community programs, using consistent anthropometric methods ensures data can be compared and interpreted meaningfully.
-              <br />- Improve Data Quality for Research and Public Health: High-quality, standardized data helps inform studies and health policies aimed at improving child health and nutrition outcomes.
-              <br />- Educate and Engage Families: When procedures are explained and done respectfully, they can empower parents and caregivers to better understand and support their child’s growth
-
+                <br />- To compare nursing students’ skills in anthropometric measurements after receiving virtual and traditional laboratory training. 
+                <br />- To assess the effectiveness of virtual and traditional laboratory training in improving nursing students’ skills in anthropometric measurements.
+                <br />- To determine the most effective training method for improving nursing students’ skills in anthropometric measurements. 
               </span>
                 )}
               </p>
