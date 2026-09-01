@@ -19,16 +19,20 @@ interface UIOverlayProps {
   cameraControllerRef: React.RefObject<CameraControllerRef | null>;
   objectsMap: Record<string, THREE.Object3D>;
   className?: string;
+  glovesDone?: boolean;   // ✅ NEW
   penDone?: boolean;
   sprayDone?: boolean;
   cottonDone?: boolean;
-  onTapClick?: () => void;   // 👈 أهو الحل: أضفناه هنا
+  onTapClick?: () => void;
+  onGlovesClick?: () => void; // ✅ OPTIONAL: handler if you want a special action
 }
 
+
 const overlayItems: OverlayItem[] = [
+  { id: 'gloves', label: 'gloves' },
   { id: 'pen', label: 'Pen' },
-  { id: 'cotton', label: 'Cotton' },
   { id: 'spray', label: 'Spray' },
+  { id: 'cotton', label: 'Cotton' },
   { id: 'tap', label: 'Tap' },
 ];
 
@@ -38,10 +42,12 @@ export default function UIOverlay({
   cameraControllerRef,
   objectsMap,
   className = '',
+  glovesDone = false, // ✅
   penDone = false,
   sprayDone = false,
   cottonDone = false,
-  onTapClick, // 👈 لازم نستقبله
+  onTapClick,
+  onGlovesClick, // ✅
 }: UIOverlayProps) {
   return (
     <div
@@ -55,10 +61,11 @@ export default function UIOverlay({
         const object = objectsMap[it.id];
         const src = it.imgSrc ?? `/images/${it.id}.png`;
 
-        const isDisabled =
-          (it.id === 'spray' && !penDone) ||
-          (it.id === 'cotton' && !sprayDone) ||
-          (it.id === 'tap' && (!penDone || !sprayDone || !cottonDone));
+      const isDisabled =
+        (it.id === 'pen' && !glovesDone) ||       // ✅ pen locked until gloves done
+        (it.id === 'spray' && !penDone) ||
+        (it.id === 'cotton' && !sprayDone) ||
+        (it.id === 'tap' && (!glovesDone || !penDone || !sprayDone || !cottonDone));
 
         return (
           <Button
@@ -69,6 +76,11 @@ export default function UIOverlay({
                 if (onTapClick) onTapClick(); // 👈 شغل الدالة
                 return;
               }
+                if (it.id === 'gloves') {
+    if (onGlovesClick) onGlovesClick(); // 🧤 شغّل الدالة
+    return; // لا تدخل في نظام الإمساك
+  }
+
 
               const controller = cameraControllerRef.current;
               if (!controller || isDisabled) return;
