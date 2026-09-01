@@ -6,31 +6,36 @@ export const lessons: {
   lesson_two: ButtonItem[]
 } = {
   lesson_one: [
-    { type: "button", id: "1vid0", text: "Goals", icon: "video", time: "" },
     { type: "button", id: "1vid1", text: "Weight", icon: "video" },
     { type: "button", id: "1vr1", text: "Lab", icon: "VR" },
     { type: "button", id: "1act1", text: "Activity", icon: "activity" },
-    { type: "button", id: "1vid2", text: "Head Circumference", icon: "video" },
-    { type: "button", id: "1vr2", text: "Lab", icon: "VR" },
-    { type: "button", id: "1act2", text: "Activity", icon: "activity" },
-    { type: "button", id: "1vid3", text: "Chest Circumference", icon: "video" },
-    { type: "button", id: "1vr3", text: "Lab", icon: "VR" },
-    { type: "button", id: "1act3", text: "Activity", icon: "activity" },
-    { type: "button", id: "1vid4", text: "Arm Circumference ", icon: "video" },
-    { type: "button", id: "1vr4", text: "Lab", icon: "VR" },
-    { type: "button", id: "1act4", text: "Activity", icon: "activity" },
-    { type: "button", id: "1vid5", text: "Length ", icon: "video" },
+
+    { type: "button", id: "1vid2", text: "Length and height ", icon: "video" },
     { type: "button", id: "1vr5", text: "Lab", icon: "VR" },
     { type: "button", id: "1act5", text: "Activity", icon: "activity" },
+
+    { type: "button", id: "1vid3", text: "Head Circumference", icon: "video" },
+    { type: "button", id: "1vr2", text: "Lab", icon: "VR" },
+    { type: "button", id: "1act2", text: "Activity", icon: "activity" },
+
+    { type: "button", id: "1vid4", text: "Chest Circumference", icon: "video" },
+    { type: "button", id: "1vr3", text: "Lab", icon: "VR" },
+    { type: "button", id: "1act3", text: "Activity", icon: "activity" },
+    
+    { type: "button", id: "1vid5", text: "Skinfold thickness ", icon: "video" },
+    { type: "button", id: "1vr4", text: "Lab", icon: "VR" },
+    { type: "button", id: "1act4", text: "Activity", icon: "activity" },
     ],
   lesson_two: [
-    { type: "button", id: "2vid0", text: "Goals", icon: "video" },
     { type: "button", id: "2vid1", text: "Weight", icon: "video" },
     { type: "button", id: "2vr1", text: "Lab", icon: "VR" },
     { type: "button", id: "2act1", text: "Activity", icon: "activity" },
     { type: "button", id: "2vid2", text: "Hight", icon: "video" },
     { type: "button", id: "2vr2", text: "Lab", icon: "VR" },
     { type: "button", id: "2act2", text: "Activity", icon: "activity" },
+    { type: "button", id: "2vid3", text: "Growth charts", icon: "video" },
+    { type: "button", id: "2vid4", text: "Body Mass Index", icon: "video" },
+
   ],
 }
 // روابط الفيديوهات
@@ -45,6 +50,8 @@ export const videoMap: Record<string, string> = {
   "2vid0": "/videos/vid2/vid0.mp4",
   "2vid1": "/videos/vid2/vid1.mp4",
   "2vid2": "/videos/vid2/vid2.mp4",
+  "2vid3": "/videos/vid2/vid3.mp4",
+  "2vid4": "/videos/vid2/vid4.mp4",
 /*****************************************************************/
 }
 // روابط النماذج
