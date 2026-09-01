@@ -7,11 +7,11 @@ import { videoMap, formLinks } from "../groupa/LessonData";
 
 export default function VideoGallery() {
   const [currentVideo, setCurrentVideo] = useState<VideoItem>({
-    id: "1vid0",
-    text: "Goals",
-    title: "Goals",
+    id: "1vid1",
+    text: "Weight",
+    title: "Weight",
     icon: "",
-    src: videoMap["1vid0"],
+    src: videoMap["1vid1"],
   });
 
   const [visitedIds, setVisitedIds] = useState<Set<string>>(new Set());
