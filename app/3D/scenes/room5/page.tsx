@@ -17,9 +17,9 @@ import AddObjects from '@/components/3D/objects/AddObjects';
 import { ProgressStage } from '@/components/3D/game/types';
 
 import gsap from 'gsap';
-import UIOverlay from '@/components/3D/game/level4/UIOverlay';
-import PlayerOneManager3D from '@/components/3D/game/level4/PlayerManager3D';
-import PlayerOneManagerUI from '@/components/3D/game/level4/PlayerManagerUI';
+import UIOverlay from '@/components/3D/game/level5/UIOverlay';
+import PlayerOneManager3D from '@/components/3D/game/level5/PlayerManager3D';
+import PlayerOneManagerUI from '@/components/3D/game/level5/PlayerManagerUI';
 
 export default function HomePage() {
   const [, setPlayerPos] = useState(new THREE.Vector3(0, 0, 0));
